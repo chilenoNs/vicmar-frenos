@@ -26,7 +26,7 @@ export default function Hero() {
                 </p>
                 <div className="mt-10 flex justify-center gap-4">
                     <Link
-                        href="https://wa.me/56933954156?text=Hola%20buenas,%20quisiera%20consultar%20por%20un%20producto%20y/o%20servicio"
+                        href="https://wa.me/56994401411?text=Hola%20buenas,%20quisiera%20consultar%20por%20un%20producto%20y/o%20servicio"
                         target="_blank"
                         className="flex items-center gap-2 rounded-md bg-primary px-8 py-3 text-lg font-bold text-white shadow-lg shadow-rose-900/20 hover:bg-rose-600 hover:scale-105 transition-all"
                     >
